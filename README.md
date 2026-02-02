@@ -1,1 +1,3 @@
-# .github
+# *Lent 2026: 10 Powerful Things to Give Up for Lent 2026 That Actually Change Your Life*
+## *Lent 2026 starts Feb 18. Start your Lenten journey with purpose. Discover the real meaning of Lent 2026 with these 10 powerful things to give up that go beyond food. Simple, spiritual, life-changing sacrifices that deepen faith, peace, reduce stress & prepare your heart for Easter. Practical + life-changing.* [More details…](https://spiritualkhazaana.com/web-stories/things-to-give-up-for-lent-2026/)
+## #Lent2026 #thingstogiveupforLent #AshWednesday2026 #Lentensacrifices #spiritualgrowth #WhattogiveupforLent2026 #Lentsacrificesideas #MeaningofLent2026 #Lentfastingalternatives #SpiritualLentpractices #AshWednesdayFebruary18 #EasterApril5 #giveupforLent 
